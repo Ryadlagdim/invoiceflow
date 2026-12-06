@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14532d">
+<title>InvoiceFlow · Invoicing and payments tracker</title>
+<meta name="description" content="Create invoices with line items, tax and discounts, record payments, track overdue balances, print with a payment QR code. Runs in the browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">IF</span><b>InvoiceFlow</b></div>
+  <nav id="nav" aria-label="Views"></nav>
+  <button class="btn primary" id="newBtn">+ New invoice</button>
+</header>
+<main id="view" tabindex="-1"></main>
+<dialog id="dlg"></dialog>
+<div id="toasts" aria-live="polite"></div>
+<footer class="foot">Static demo with sample data stored in your browser. No login, no server. <a href="https://github.com/Ryadlagdim/invoiceflow">Source</a></footer>
+<script src="js/common.js"></script>
+<script src="js/qrcode.js"></script>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
